@@ -22,7 +22,7 @@
 |4:00 to 5:30 | 1.8| Activity 2:<ul><li>Confirm Label Information (LIB and LFIB)</li><li>Validate Data Plane Synchronization (LDP-IGP Sync)</li></ul>|
 
 
-### Day 2 
+### Day 2: 
 
 |Time | Index | Topic|
 |-----|------|------|
@@ -34,7 +34,7 @@
 |3:30 to 4:00|-|Tea Break|
 |4:00 to 5:40 | 2.5 | TBD|
 
-### Day 3 
+### Day 3: 
 
 |Time | Index | Topic|
 |-----|------|------|
