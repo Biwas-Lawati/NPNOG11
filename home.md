@@ -7,6 +7,8 @@
 
 [Day 1 Slides](https://docs.google.com/presentation/d/1QOeiFHZDIpGMn208fTFFK7ze3tMFVfHg/edit?usp=drive_link&ouid=107911667723657863830&rtpof=true&sd=true)
 
+[Day 1 Lab WorkBook](https://drive.google.com/file/d/1nuqiWIYISjKynBDFiZZc9s0bkxf6D_Pd/view?usp=sharing)
+
 | Time | Index| Topic | 
 |-----|-----|-----|
 |9:30 to 11:00| 1.1 | Need and Benefits of MPLS|
