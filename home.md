@@ -9,6 +9,9 @@
 
 [Day 1: Lab WorkBook](https://drive.google.com/file/d/1nuqiWIYISjKynBDFiZZc9s0bkxf6D_Pd/view?usp=sharing)
 
+[Day 1: Lab Diagram](https://drive.google.com/file/d/1m_MQ60lZ5xGJcacmmDHr80HfgXg7wPAj/view?usp=drive_link)
+
+
 | Time | Index| Topic | 
 |-----|-----|-----|
 |9:30 to 11:00| 1.1 | Need and Benefits of MPLS|
