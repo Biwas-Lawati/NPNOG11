@@ -11,6 +11,8 @@
 
 [Day 1: Lab Diagram](https://drive.google.com/file/d/1m_MQ60lZ5xGJcacmmDHr80HfgXg7wPAj/view?usp=drive_link)
 
+[Day 1: Lab Credentials](https://docs.google.com/document/d/1QjDxT2MyA8dQ1E_51wD522wkgoWc1tovpHbGkz4Uw0I/edit?usp=sharing)
+
 
 | Time | Index| Topic | 
 |-----|-----|-----|
