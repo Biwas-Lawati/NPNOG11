@@ -59,13 +59,30 @@
 
 
 ### Day 3: 
+## Overview
 
-|Time | Index | Topic|
-|-----|------|------|
-|9:30 to 11:00 | 2.1 |TBD |
-|11:00 to 11:30 | - | Break Time |
-|11:30 to 1:00|2.2|TBD|
-|1:00 to 2:00|-| Lunch Break|
-|2:00 to 3:30| 2.4| TBD|
-|3:30 to 4:00|-|Tea Break|
-|4:00 to 5:40 | 2.5 | TBD|
+### Day 3: 
+
+[Day 3: Slides](https://docs.google.com/presentation/d/1yMY_P2OxtdLsp28jtBuqV1jTJfBFDo00/edit?usp=sharing&ouid=110093793640292452565&rtpof=true&sd=true)
+
+[Day 3: Lab WorkBook](https://drive.google.com/file/d/1-FET-rII2FB4T5nPR3WQ_woVIgrbdPHz/view?usp=sharing)
+
+[Day 3: Lab Diagram](https://drive.google.com/file/d/1m_MQ60lZ5xGJcacmmDHr80HfgXg7wPAj/view?usp=drive_link)
+
+[Day 3: Lab Credentials](https://docs.google.com/document/d/1QjDxT2MyA8dQ1E_51wD522wkgoWc1tovpHbGkz4Uw0I/edit?usp=sharing)
+
+
+| Time | Index| Topic | 
+|-----|-----|-----|
+|9:30 to 11:00| 3.1 | IPv6 Concepts|
+| |3.2|	IPv6+Addressing |
+|11:00 to 11:30 | - | Coffee Break 
+|11:30 to 1:00|3.3|Why IPv6 matters for SP Core? |
+||3.4| Discussion on challenges for delivering IPv6 service on the SP Core|
+||3.5| Understanding 6VPE Architecture (RFC- 4659)| 
+||3.6| Pros and cons for using 6VPE|
+|1:00 to 2:00|-|Lunch Break|
+|2:00 to 3:30 |2.7 | Lab Activity :<br>Activity 1:<ul><li>Implement Dual-Stack on Edge Devices (CEs)</li><li>Establish MP-BGP VPNv6 Peering via RR (Route-Reflector)</li></ul>|
+|3:30 to 4:00 | -| Coffee break|
+|4:00 to 5:30 | 2.8| Activity 2:<ul><li>Verify End-to-End VPNv6 Control Plane & Data Plane
+</li><li>Lab Recap</li></ul>|
