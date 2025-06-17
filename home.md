@@ -64,7 +64,6 @@
 ### Day 3: 
 
 [Day 3: Slides](https://docs.google.com/presentation/d/1yMY_P2OxtdLsp28jtBuqV1jTJfBFDo00/edit?usp=sharing&ouid=110093793640292452565&rtpof=true&sd=true)
-(https://drive.google.com/file/d/19r1kI78H6VEtRUpTGLKmMq3i0OlocDo0/view?usp=sharing)
 
 [Day 3: Lab WorkBook](https://drive.google.com/file/d/1-FET-rII2FB4T5nPR3WQ_woVIgrbdPHz/view?usp=sharing)
 
