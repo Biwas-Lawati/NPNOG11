@@ -84,5 +84,4 @@
 |1:00 to 2:00|-|Lunch Break|
 |2:00 to 3:30 |3.7 | Lab Activity :<br>Activity 1:<ul><li>Implement Dual-Stack on Edge Devices (CEs)</li><li>Establish MP-BGP VPNv6 Peering via RR (Route-Reflector)</li></ul>|
 |3:30 to 4:00 | -| Coffee break|
-|4:00 to 5:30 | 3.8| Activity 2:<ul><li>Verify End-to-End VPNv6 Control Plane & Data Plane
-</li><li>Lab Recap</li></ul>|
+|4:00 to 5:30 | 2.8| Activity 2:<ul><li>Verify End-to-End VPNv6 Control Plane & Data Plane</li><li>LAB Recap</li></ul>|
