@@ -75,7 +75,7 @@
 | Time | Index| Topic | 
 |-----|-----|-----|
 |9:30 to 11:00| 3.1 | IPv6 Concepts|
-| |3.2|	IPv6+Addressing |
+| |3.2|	IPv6 Architecture |
 |11:00 to 11:30 | - | Coffee Break 
 |11:30 to 1:00|3.3|Why IPv6 matters for SP Core? |
 ||3.4| Discussion on challenges for delivering IPv6 service on the SP Core|
