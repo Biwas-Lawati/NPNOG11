@@ -87,3 +87,33 @@
 |2:00 to 3:30 |3.7 | Lab Activity :<br>Activity 1:<ul><li>Implement Dual-Stack on Edge Devices (CEs)</li><li>Establish MP-BGP VPNv6 Peering via RR (Route-Reflector)</li></ul>|
 |3:30 to 4:00 | -| Coffee break|
 |4:00 to 5:30 | 2.8| Activity 2:<ul><li>Verify End-to-End VPNv6 Control Plane & Data Plane</li><li>LAB Recap</li></ul>|
+
+
+### Day 4: 
+## Overview
+
+### Day 4: 
+
+[Day 4: Slides-1](https://drive.google.com/file/d/1iewNKKhmk7s3YZ6nkAg1JFjx2jmCJNit/view?usp=sharing)
+
+
+[Day 4: Lab WorkBook](https://drive.google.com/file/d/1kpgYPhuqN8_QvKTKBfRycSgbSCqjpgI7/view?usp=sharing)
+
+[Day 4: Lab Diagram](https://drive.google.com/file/d/1jZu2ceANG0nAHNT1nHFofR2LZlFPRgYS/view?usp=sharing)
+
+[Day 4: Lab Credentials](https://docs.google.com/document/d/1QjDxT2MyA8dQ1E_51wD522wkgoWc1tovpHbGkz4Uw0I/edit?usp=sharing)
+
+
+| Time | Index| Topic | 
+|-----|-----|-----|
+|9:30 to 11:00| 4.1 | Overview of MPLS TE|
+| |4.2|	RSVP (Resource Reservation Protocol |
+|11:00 to 11:30 | - | Coffee Break 
+|11:30 to 1:00|4.3|Attributes of TE |
+||4.4| Enabling RSVP for TE|
+||4.5| Setup TE-LSP | 
+||4.6| Forwarding traffic down the Tunnel|
+|1:00 to 2:00|-|Lunch Break|
+|2:00 to 3:30 |4.7 | Lab Activity :<br>Activity 1:<ul><li>Enabling RSVP for Traffic Engineering</li><li>Setup Tunnels with explicit path options</li></ul>|
+|3:30 to 4:00 | -| Coffee break|
+|4:00 to 5:30 | 4.8| Activity 2:<ul><li>Configure FRR with link protection</li><li>Analyze the label adding when FRR is implemented</li></ul>|
