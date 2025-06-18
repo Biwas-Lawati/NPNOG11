@@ -96,7 +96,7 @@
 
 [Day 4: Slides-1](https://drive.google.com/file/d/1iewNKKhmk7s3YZ6nkAg1JFjx2jmCJNit/view?usp=sharing)
 
-[Day 4: Slides-2](https://docs.google.com/presentation/d/1Qe6N24fGa6sXe34QBPypNR6FitFtDlFoQQqTwnCERA0/edit?usp=sharing)
+[Day 4: Slides-2](https://docs.google.com/presentation/d/1neJMcQlPY7LSF6MMtiS0aUTl0RqfGFeC/edit?usp=sharing&ouid=110093793640292452565&rtpof=true&sd=true)
 
 [Day 4: Lab WorkBook](https://drive.google.com/file/d/1kpgYPhuqN8_QvKTKBfRycSgbSCqjpgI7/view?usp=sharing)
 
